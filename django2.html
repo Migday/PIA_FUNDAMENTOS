@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>Agregar miembro</h1>
+
+<form action="addrecord/" method="post">
+    {% csrf_token %}
+    Nombre:<br>
+    <input name="firstname" type="text">
+    <br><br>
+    Apellido:<br>
+    <input name="lastname" type="text">
+    <br><br>
+    <input type="submit" value="Guardar">
+</form>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Autobiografía de Hugo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Autobiografía de Hugo Alberto Flores Sánchez</h1>
+    <p>Licenciatura en Tecnologías de la Información - FACPYA UANL</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#facultad">Mi Facultad</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="#interactivo">Zona Interactiva</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <aside>
+      <h3>Datos personales</h3>
+      <ul>
+        <li>📅 Nacimiento: 8 de junio de 2005</li>
+        <li>📍 Lugar: Sabinas Hidalgo, N.L.</li>
+        <li>🏫 Escuela actual: FACPYA UANL</li>
+        <li>💼 Trabajo: Church’s Chicken</li>
+      </ul>
+    </aside>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p>Hola, soy <b>Hugo Alberto Flores Sánchez</b>. Tengo 20 años y actualmente estudio la <b>Licenciatura en Tecnologías de la Información</b> en la <b>FACPYA UANL</b>.</p>
+      <p>Soy responsable, dedicado y me gusta aprender sobre computación y redes. Trabajo en una sucursal de <b>Church’s Chicken</b> mientras estudio.</p>
+    </section>
+
+    <section id="facultad">
+      <h2>Mi Facultad</h2>
+      <p>Estudio en la Facultad de Contaduría Pública y Administración (FACPYA) de la UANL, en Sabinas Hidalgo, N.L.</p>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.608263663548!2d-100.17529012535304!3d26.51297277687733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8664d9865f9e401f%3A0xa0324e7e558b427!2sFACPYA%20UANL%20Sabinas%20Hidalgo!5e0!3m2!1ses!2smx!4v1730825630919!5m2!1ses!2smx"
+        width="600" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <section id="galeria">
+      <h2>Galería personal</h2>
+      <div class="galeria">
+        <img src="https://via.placeholder.com/200x120?text=Estudios" alt="Estudios">
+        <img src="https://via.placeholder.com/200x120?text=Trabajo" alt="Trabajo">
+        <img src="https://via.placeholder.com/200x120?text=Amigos" alt="Amigos">
+      </div>
+    </section>
+
+    <section id="hobbies">
+      <h2>Mis pasatiempos</h2>
+      <ul>
+        <li>🎮 Jugar videojuegos (Terraria, FIFA, Rocket League)</li>
+        <li>💪 Ir al gimnasio y entrenar</li>
+        <li>🎧 Escuchar música</li>
+        <li>🍗 Probar y cocinar comida</li>
+      </ul>
+    </section>
+
+    <section id="contacto">
+      <h2>Contáctame</h2>
+      <form id="formulario">
+        <label>Nombre:</label>
+        <input type="text" id="nombre" placeholder="Tu nombre">
+        <label>Correo:</label>
+        <input type="email" id="correo" placeholder="Tu correo electrónico">
+        <label>Mensaje:</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje..."></textarea>
+        <!-- botones con id para selección segura en JS -->
+        <div class="botones-form">
+          <button type="button" id="btnEnviar">Enviar</button>
+          <button type="button" id="btnBorrar">Borrar</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="interactivo">
+      <h2>Zona interactiva</h2>
+      <p>Presiona el botón para cambiar el color de fondo 🌈</p>
+      <button id="btnColor">Cambiar color</button>
+
+      <p style="margin-top:18px;">Presiona el botón para encender o apagar la luz 💡</p>
+      <img id="foco" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Foco" width="100">
+      <br>
+      <button id="btnFoco" style="margin-top:8px;">Encender / Apagar</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Autobiografía de Hugo Flores</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

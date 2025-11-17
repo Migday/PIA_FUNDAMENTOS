@@ -1,0 +1,132 @@
+:root{
+  --bg-start: #00203F;
+  --bg-end: #ADEFD1;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, var(--bg-start), var(--bg-end));
+  color: #222;
+}
+
+header {
+  background-color: #00203F;
+  color: #ADEFD1;
+  text-align: center;
+  padding: 30px 10px;
+  border-bottom: 5px solid #ADEFD1;
+}
+
+nav {
+  background: #024873;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 12px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+aside {
+  flex: 1 1 250px;
+  background-color: #e9f5f0;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+section {
+  flex: 3 1 600px;
+}
+
+h2 {
+  color: #024873;
+  border-left: 5px solid #ADEFD1;
+  padding-left: 10px;
+}
+
+ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+.galeria {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.galeria img {
+  width: 200px;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+input, textarea {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background-color: #024873;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #03658C;
+}
+
+footer {
+  background-color: #00203F;
+  color: #ADEFD1;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+.botones-form {
+  display:flex;
+  gap:10px;
+  margin-top:8px;
+}

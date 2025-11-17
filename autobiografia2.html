@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Autobiografía</title>
+</head>
+<body>
+  <h1>Autobiografía</h1>
+  <p id="info"></p>
+
+  <script>
+    // Datos personales
+    let nombre = "Hugo Alberto Flores Sánchez";
+    let fechaNacimiento = "8 de junio de 2005";
+    let lugarNacimiento = "Sabinas Hidalgo, Nuevo León";
+    let estudios = "Estudiante de Tecnologías de la Información";
+    let trabajo = "Empleado en Church's Chicken";
+    let hobbies = ["Jugar videojuegos", "Escuchar música"];
+
+    // Texto autobiográfico
+    let texto = "Hola, mi nombre es " + nombre + ". Nací el " + fechaNacimiento + 
+      " en " + lugarNacimiento + ". Actualmente soy " + estudios + 
+      " y trabajo como " + trabajo + ". En mi tiempo libre me gusta " + 
+      hobbies.join(", ") + ".";
+
+    // Mostrar información en el documento
+    document.getElementById("info").innerText = texto;
+  </script>
+</body>
+</html>

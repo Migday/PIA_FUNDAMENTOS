@@ -1,0 +1,79 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+header.hero {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header.hero h1 {
+  margin: 0;
+  color: #222;
+}
+
+.lead {
+  color: #555;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+#profile-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.contact-box {
+  background: #0077b6;
+  color: #fff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+main {
+  display: flex;
+  gap: 20px;
+}
+
+article.bio {
+  flex: 2;
+}
+
+aside.side {
+  flex: 1;
+}
+
+.section h2 {
+  color: #0077b6;
+  border-bottom: 2px solid #0077b6;
+  padding-bottom: 4px;
+  margin-bottom: 10px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9em;
+  color: #777;
+}
